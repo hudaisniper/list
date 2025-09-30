@@ -1,0 +1,3476 @@
+[
+  {
+    "Company Name": "6amTech",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://6amtech.com",
+    "Career Page": "https://6amtech.com/career",
+    "Linkedin": "https://www.linkedin.com/company/6amtech/",
+    "Facebook": "https://www.facebook.com/6amtech?mibextid=ZbWKwL",
+    "Location": "Mirpur Dohs, Dhaka",
+    "Details": "6amTech is a Bangladeshi software company that develops web and mobile applications for its IT partner and entrepreneurs,\n\nWe are selling software in partnership with Envato, the world's Largest software marketplace, bamTech is one of the fastest-growing software providers in Codecanyon.\n\nOur mission is to help our clients succeed by providing customizable software solutions and expert support. We believe in putting our clients first, and our core values include innovation, integrity, and excellence.\n\nWe also take pride in our positive and productive work environment and are committed to fostering a culture of innovation and excellence.",
+    "Tech Stack": [
+      "Flutter",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "ACOTE Group",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://acotegroup.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/acotegroup/",
+    "Facebook": "https://www.facebook.com/AcoteGroup?mibextid=ZbWKwL",
+    "Location": "DTX Business Center, Kuril, Dhaka",
+    "Details": "BPO, IT& Design, AI Hub",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Advanced Software Development - ASD",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.asdbd.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Banani E Block, Road 10, Dhaka 1213",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Ambala IT",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.ambalait.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://bd.linkedin.com/company/ambalait",
+    "Facebook": "https://www.facebook.com/ambalait/",
+    "Location": "House-67, Block-Ka, Pisciculture Housing Society, Shyamoli, Dhaka 1207",
+    "Details": "Ambala IT is a customer oriented electronic security and customized IT solution provider with a far reaching vision of adding values to the society and industry we operate in. Most of our solutions are backed up by years of market experience and extensive R&D (Research & Development). We offer services which includes ERP, Microfinance Management System, HR Management System, Inventory Management System, POS, E-commerce, Mobile Device Management solution and other products. Since its inception in April 01, 2016, Ambala IT gradually approached towards its focus of emerging as a pioneer customized IT solution provider. We have software professionals who build an expert team and developed products that have become matured over the years of maintenance and support for our clients.",
+    "Tech Stack": [
+      "Laravel",
+      "Python",
+      "Flutter"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Amharc Tech",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://amharctech.com/",
+    "Career Page": "https://amharctech.com/career",
+    "Linkedin": "https://www.linkedin.com/company/amharctech/mycompany/",
+    "Facebook": "https://www.facebook.com/AmharcTech/",
+    "Location": "Dublin, Ireland",
+    "Details": "Global IT company based in Dublin, Ireland; specializing in custom software and digital marketing.",
+    "Tech Stack": [
+      "MEAN",
+      "Laravel",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Anchorblock Technology",
+    "Work Type": [
+      "On site",
+      "Remote"
+    ],
+    "Website": "https://anchorblock.ai/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/anchorblock/",
+    "Facebook": "https://www.facebook.com/p/Anchorblock-Technology-100086305179015/",
+    "Location": "Banani, Dhaka",
+    "Details": "Anchorblock Technology is a fintech company that works on developing Algorithmic Trading, Blockchain, and Machine Learning solutions. They occasionally hire interns in their Quant team who work remotely.",
+    "Tech Stack": [
+      "Python",
+      "C++"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Appscode Inc.",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://appscode.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/appscode",
+    "Facebook": "https://www.facebook.com/appscode",
+    "Location": "Uttara, Dhaka",
+    "Details": "Accelerating the transition to Containers by building a Kubernetes-native Data Platform. \n\nAppsCode Inc. was founded by Tamal Saha in 2016. Before founding AppsCode, Tamal was a software engineer at Google and Amazon. He has a Master of Computer Science degree from University of Virginia. He completed his Bachelor’s degree in CSE from BUET, Dhaka, Bangladesh. He comes from Bangladesh.",
+    "Tech Stack": [
+      "Cloud Native Apps"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "APSIS Solutions Ltd",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://apsissolutions.com/",
+    "Career Page": "https://apsissolutions.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/apsis-bd",
+    "Facebook": "https://www.facebook.com/apsissolutionsltd.bd/",
+    "Location": "Banani, Dhaka",
+    "Details": "The Apsis solution leverages our experience, in working successfully in the Sales & Distribution Industry, Financial Industry, Telecom Industry & other large Corporate for the past few years. Our solution and expertise mean that Apsis will be able to deliver a complete solution working in harmony with client’s environment.",
+    "Tech Stack": [
+      "Javascript",
+      "NodeJS",
+      "ReactJS",
+      "NextJS",
+      "NestJS",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Apurba Technologies Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://apurba.com.bd/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/apurba-technologies-ltd/",
+    "Facebook": "N/A",
+    "Location": "Road # 22, House # B/158, Flat # 3(2nd Floor), Mohakhali New DOHS Dhaka, Bangladesh",
+    "Details": "Apurba was founded by a group of technology veterans who have been working in the cutting edge of software development in the Silicon valley, USA for many years. We are experts in agile software development. We run on the cloud. We run on your cell phones. We run behind your firewall. We are ubiquitous.",
+    "Tech Stack": [
+      "C#",
+      "Machine Learning",
+      "Spring boot",
+      "ASP.net"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Arraytics",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://arraytics.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/arraytics",
+    "Facebook": "https://www.facebook.com/arraytics",
+    "Location": "Mohammadpur, Dhaka",
+    "Details": "Wordpress theme and plugin development company. Also working on SaaS platforms now.",
+    "Tech Stack": [
+      "PHP",
+      "ReactJS",
+      "Wordpress",
+      "Javascript"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Auxinix",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://auxinix.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/auxinix",
+    "Facebook": "https://www.facebook.com/auxinix",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [
+      "PHP",
+      "Javascript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "AvienTech",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://avientech.com/",
+    "Career Page": "https://avientech.com/contact/",
+    "Linkedin": "https://www.linkedin.com/company/avientech/",
+    "Facebook": "https://www.facebook.com/avientech/",
+    "Location": "BTI Premier Plaza (Level # 3), Plot-Cha 90/A- Pragati Sharani, Gulshan, Dhaka",
+    "Details": "AvienTech is a full-service IT-enabled service provider built on purpose. From domain registration to hosting, web application development to e-Commerce solutions, and IT consultancy to digital marketing, our world-class professionals are here to fulfill every digital need. Be it a simple web application or complex software, we take pride in what we do and we do it best. Quality, innovation, affordability, and customer satisfaction are guaranteed – customer’s customer satisfaction first.",
+    "Tech Stack": [
+      "Web design"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Awe Design Studio",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://awestudio.agency",
+    "Career Page": "https://awestudio.agency/career",
+    "Linkedin": "https://www.linkedin.com/company/awedesignstudio",
+    "Facebook": "N/A",
+    "Location": "Sylhet, Bangladesh",
+    "Details": "Awe Design Studio is a dynamic full-cycle agency specializing in crafting captivating web and mobile user interfaces. With a keen focus on innovation and creativity, we excel in delivering exceptional digital experiences. Our expertise spans across a spectrum of technologies including PHP Laravel, Next.js, WordPress, and Webflow, ensuring versatile solutions tailored to your needs. Committed to excellence, we seamlessly blend design aesthetics with cutting-edge development, creating impactful solutions that resonate with your audience. At Awe Design Studio, we transform visions into reality, bringing forth bespoke digital experiences that inspire and engage.",
+    "Tech Stack": [
+      "Laravel",
+      "NextJS",
+      "PHP",
+      "ReactJS",
+      "Wordpress",
+      "Flutter",
+      "Webflow"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "BacBon Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.bacbonltd.com/",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Banasree",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.net",
+      "Laravel",
+      "PHP",
+      "ReactJS",
+      "AngularJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "BdCalling IT Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://bdcalling.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/career-at-bdcalling/about",
+    "Facebook": "https://www.facebook.com/bdcallingitltd",
+    "Location": "Banasree, Rampura, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "CMS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Bdtask Limited",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.bdtask.com/",
+    "Career Page": "https://www.bdtask.com/career.php",
+    "Linkedin": "https://www.linkedin.com/company/bdtask/",
+    "Facebook": "https://www.facebook.com/bdtaskteam/",
+    "Location": "B-25, 4th Floor, Mannan Plaza Dhaka, 1229",
+    "Details": "Bdtask, Inc. has a global reputation for up-to-scratch customer experience which marks us as one of the best software development companies in the world.",
+    "Tech Stack": [
+      "Flutter",
+      "Laravel",
+      "PHP",
+      "Python",
+      "ReactJS",
+      "CodeIgniter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "BdThemes",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://bdthemes.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://bd.linkedin.com/company/bdthemes",
+    "Facebook": "https://m.facebook.com/bdthemes",
+    "Location": "Bogura",
+    "Details": "At BdThemes, we provide flexible WordPress add-ons that enable you to maximize your potential and enhance your business goals. We understand that every business has unique requirements where variable niches are involved. That’s why we designed our products to deliver a comprehensive level of freedom in customization.",
+    "Tech Stack": [
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Binary Fusion",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://binary-fusion.com/",
+    "Career Page": "https://binary-fusion.com/contact-us",
+    "Linkedin": "https://www.linkedin.com/company/binaryfusion",
+    "Facebook": "https://www.facebook.com/binaryfusion/",
+    "Location": "Dhaka",
+    "Details": "We are a creative team of designers and programmers who are passionate about crafting web and mobile applications. With over 10 years of experience, our focus has been on generating exceptional ideas and transforming them into reality in a practical and down-to-earth manner. Our goal is to develop websites and apps that not only look appealing and perform effortlessly, but also help our clients attract new customers and foster the growth of their businesses.",
+    "Tech Stack": [
+      "Javascript",
+      "Laravel",
+      "PHP",
+      "ReactJS",
+      "NodeJS",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Binate Solutions Ltd",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://www.binate-solutions.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/binatesolutions/",
+    "Facebook": "https://www.facebook.com/BinateSolutions",
+    "Location": "H-1148, R-9A, Mirpur DOHS, Dhaka 1216",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Python",
+      "PHP",
+      "Javascript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Bit Apps (Bit Code)",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://bitapps.pro",
+    "Career Page": "https://bitapps.pro/contact",
+    "Linkedin": "https://www.linkedin.com/company/bitapps",
+    "Facebook": "https://www.facebook.com/bitappsfb",
+    "Location": "Chattogram, Bangladesh",
+    "Details": "Bit Apps is a company that specializes in creating high-quality Wordpress plugins and Sass software.",
+    "Tech Stack": [
+      "Javascript",
+      "PHP",
+      "ReactJS",
+      "Wordpress",
+      "TypeScript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Bit Byte Technology Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://bitbytetechnology.com/",
+    "Career Page": "https://bitbytetechnology.com/career",
+    "Linkedin": "https://www.linkedin.com/company/bit-byte-technology",
+    "Facebook": "https://www.facebook.com/bitbytetech/",
+    "Location": "Banasree, Rampura, Dhaka",
+    "Details": "Bit Byte Technology Ltd. is one of the leading Design Innovation Technology Companies in Bangladesh mostly.",
+    "Tech Stack": [
+      "Laravel",
+      "PHP",
+      "Javascript",
+      "NodeJS",
+      "ReactJS",
+      "VueJS",
+      "Python",
+      "Ruby"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Bit Mascot",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://www.bitmascot.com/",
+    "Career Page": "https://www.bitmascot.com/careers/",
+    "Linkedin": "https://www.linkedin.com/company/bit-mascot",
+    "Facebook": "https://www.facebook.com/BitMascot",
+    "Location": "N/A",
+    "Details": "Bit Mascot is a leading digital agency based in Dhaka, Bangladesh. With some of the most creative, talented minds in the business, Bit Mascot provides innovative, custom digital strategy and software solutions to our clients around the globe.",
+    "Tech Stack": [
+      "C#",
+      "Java",
+      "PHP",
+      "Spring boot",
+      "VueJS",
+      "ASP.net",
+      "Groovy and Grails"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "BitLeet Inc.",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://bitleet.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://linkedin.com/company/bitleet",
+    "Facebook": "https://www.facebook.com/bitleet/",
+    "Location": "3rd Floor, Shila Brishty Market, Pollibiddut, Chandra, Kaliakair, Gazipur",
+    "Details": "BitLeet Inc. is a multitenent organization founded in 2016 with the mantra \"Build Together, Lead Together,\" Bitleet Incorporation is dedicated to propelling startups to the forefront of their industries. Our mission is clear: to provide comprehensive support and innovative solutions that empower startups to thrive in the competitive market landscape. From domain choosing to cutting-edge thecnical development, design to branding strategies, we're committed to delivering excellence and fostering success. At Bitleet, we believe in the power of collaboration and relentless dedication to our clients' growth. Join us on this journey, where dreams become achievements, and startups become leaders.",
+    "Tech Stack": [
+      "Oracle",
+      "Oracle APEX"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Bizzntek Ltd.",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://bizzntek.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/bizzntek/jobs/",
+    "Facebook": "https://www.facebook.com/bizzntek/",
+    "Location": "House 27, Road 05, Sector 13, Uttara, Dhaka 1230",
+    "Details": "Bizzntek Ltd specializes in software development for Dynamics365 ERP, CRM, and Web & Mob applications",
+    "Tech Stack": [
+      "NextJS",
+      "NodeJS",
+      "ReactJS",
+      "ASP.net"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "BJIT limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "N/A",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Blubird Interactive Ltd",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://blubirdinteractive.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/blubird-interactive/jobs/",
+    "Facebook": "https://www.facebook.com/BluBirdInteractive",
+    "Location": "Dhanmondi 27, Shaptak Square, 7th Floor",
+    "Details": "We are a creative software development company with a vast amount of knowledge that\nranges from single page website development to SaaS development\nand enterprise grade software development. Our strengths lie in our ability to develop products and applications that are vibrant, scalable and easily manageable.\n\nOur expertise is sought after by clients world wide, and we have been commemorated for our creative innovation and skill set in all client’s commendations. With a firm belief that knowledge and communication must be at the core of any development, we take a strategic approach to every project we are hired to do.\n\nOur goal is to help clients develop software and apps that will get noticed, empower, engage, and facilitate. We are here to make things better — better for people, better for business, better for the world. In this and in anything we are tasked with, we never disappoint!",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "Wordpress",
+      "ReactJS",
+      "NextJS",
+      "VueJS"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Brain Station 23 PLC",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://brainstation-23.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/brain-station-23-plc",
+    "Facebook": "https://www.facebook.com/brainstation23",
+    "Location": "Mohakhali and Mirpur, Dhaka",
+    "Details": "It was in 2006, with little capital but a pocketful of belief our CEO, Raisul Kabir started Brain Station 23, a software company, right after graduating from BUET. The new company initially focused on the international market with the local market added in 2010. Since then the company has shown a continuous growth and currently employs over 700+ software engineers. Brain Station 23 is now not only an established name in Bangladesh but also in countries like the USA, UK, Netherlands, Denmark, Japan, Norway, Sweden, Germany, Canada, Switzerland, Turkey and the Middle East etc.",
+    "Tech Stack": [
+      "DevOps",
+      "QA Automation",
+      "ServiceDesk",
+      "Java",
+      "ASP.net",
+      "Android",
+      "Azure",
+      "Machine Learning",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Btrac Solutions",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.btracsolutions.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.net",
+      "Laravel",
+      "NodeJS"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Cefalo Bangladesh Limited",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.cefalo.com/en/",
+    "Career Page": "https://career.cefalo.com/",
+    "Linkedin": "https://www.linkedin.com/showcase/cefalobangladesh/",
+    "Facebook": "https://www.facebook.com/cefalobangladesh",
+    "Location": "House: 26, Road: 05, Dhanmondi, Dhaka, Bangladesh.",
+    "Details": "Cefalo is a Norway-based software development and IT service provider company with its development centre in Dhaka, Bangladesh and headquarters in Oslo, Norway. We have 250+ highly skilled software development consultants working with the latest web, mobile and cloud stacks along with micro-service architecture and CI/CD pipeline, exercising industry-standard principles & best practices to build scalable, high-performance & robust software solutions for some of the big players in Europe. We are also working with Manual and Automated Software Testing, Al, Machine Learning, Business Intelligence, Data Science and Industry 4.0 technologies.",
+    "Tech Stack": [
+      ".NET",
+      "NodeJS",
+      "ReactJS",
+      "Spring boot",
+      "AWS",
+      "Azure"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Chaldal",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://chaldal.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/chaldalcom",
+    "Facebook": "N/A",
+    "Location": "Banani Chairmanbari",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.net",
+      "ReactJS",
+      ".NET",
+      "ASP.NET Core",
+      "C#",
+      "TypeScript",
+      "Azure",
+      "DevOps",
+      "F#",
+      "SqlServer"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Code Rex",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.coderex.co/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/coderex-ltd",
+    "Facebook": "https://www.facebook.com/coderexco/",
+    "Location": "Level 12B, Chandrashila Suvastu Tower, 69/1 Panthapath, Dhaka 1205",
+    "Details": "Transforming ideas into reality through technology.",
+    "Tech Stack": [
+      "Laravel",
+      "MongoDB",
+      "MySQL",
+      "NextJS",
+      "NodeJS",
+      "PHP",
+      "Python",
+      "ReactJS",
+      "VueJS",
+      "GraphQL",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "CodeNext IT",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.codenextit.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/codenextit",
+    "Facebook": "https://www.facebook.com/codenextit",
+    "Location": "4th Floor, Hazi Akbar Ali Super Market, Abdul Hamid Road, Pabna, Bangladesh",
+    "Details": "CodeNext IT represents various hand-prints in tech industries by developing software, web applications, and websites, creating UI designs, and working with web templates in popular marketplaces like Themeforest and Template Monster. We also allow diploma-in-engineering students to take advantage of their industrial training. In addition to that, we also instruct new learners to spread the knowledge of these niches to our hometown and also the whole country.\nOur ambitions are clear, we wanna create a historical mark on this industry by spreading knowledge, quality, and perfection.",
+    "Tech Stack": [
+      "MERN",
+      "Laravel",
+      "Figma"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Coder Orbit",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://coderorbit.com",
+    "Career Page": "https://coderorbit.com/career",
+    "Linkedin": "https://www.linkedin.com/company/coderorbit",
+    "Facebook": "https://www.facebook.com/coderorbit",
+    "Location": "House #1, Lane #10, Road #11, Mirpur #11, Dhaka-1216, Bangladesh",
+    "Details": "We are trying to make a skill-able new orbit in the world, So why are you late to contribute with us?\n\nWe provide a professional API like below:\n\n- Ecommerce\n- Accountant Managment\n- POS (point of sale)\n- HRM (human resource managment)\n- CRM (customer relation managment)\n- Blog (CMS)",
+    "Tech Stack": [
+      "Laravel",
+      "PHP",
+      "VueJS",
+      "NextJS",
+      "Android",
+      "iOS",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Coder71 Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.coder71.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/coder71",
+    "Facebook": "https://www.facebook.com/Coder71Ltd/",
+    "Location": "Mirpur, Dhaka",
+    "Details": "Coder71 Ltd. was founded in 2015 to meet the growing demand of the fast growing IT industry, Robust Solution",
+    "Tech Stack": [
+      "Shopify",
+      "PHP",
+      "Laravel",
+      "ReactJS",
+      "NextJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Codexpert",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://codexpert.io/",
+    "Career Page": "N/A",
+    "Linkedin": "https://bd.linkedin.com/company/codexpertio",
+    "Facebook": "https://www.facebook.com/codexpert.io/",
+    "Location": "House #1018, Road #9 Avenue 9, Mirpur DOHS, Dhaka 1216",
+    "Details": "Codexpert is a team of talented developers that works mainly on WordPress-based products and projects.They created CoDesigner, CoSchool, WC Affiliate, Share Logins, and some other amazing plugins that help thousands of users across the globe.",
+    "Tech Stack": [
+      "Javascript",
+      "PHP",
+      "ReactJS",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Commlink Info Tech Limited",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.commlinkinfotech.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/commlink-info-tech-ltd.",
+    "Facebook": "https://web.facebook.com/commlinkinfotechltd",
+    "Location": "Road - 23/A, House 03, Gulshan 01, Dhaka 1212",
+    "Details": "Commlink Info Tech Ltd. is a leading research oriented company in Bangladesh which is continuously showing its excellence in various branches of recent emerging & cutting edge technologies including latest telecommunication & networking solution. The business model positions Commlink at the forefront in providing end-to-end Networking, Telecommunication & Business solutions in the Local and International markets.\n \nSince its inception in 2005, Commlink has been targeting to provide elegant solutions to complex problems. Being equipped by a core of genius research minds, Commlink is dedicated to make life easier by making the best possible use of cutting-edge technologies. Commlink deals with a wide array of problems, ranging from typical corporate house management systems to embedded system solutions.",
+    "Tech Stack": [
+      "ASP.net",
+      "Java",
+      "PHP",
+      "ReactJS",
+      "Android"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Computer Network Systems Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.site.cnsbd.com/",
+    "Career Page": "https://www.site.cnsbd.com/careers.html",
+    "Linkedin": "https://www.linkedin.com/company/computer-network-systems-limited",
+    "Facebook": "N/A",
+    "Location": "CNS Tower, Road 17 & 18, Block E, Bashundhara RA, Dhaka-1229",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Laravel",
+      "Spring boot",
+      "AngularJS",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Craftsmen",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://craftsmenltd.com/",
+    "Career Page": "https://careers.craftsmenltd.com/",
+    "Linkedin": "https://www.linkedin.com/organization-guest/company/craftsmenltd",
+    "Facebook": "https://www.facebook.com/craftsmenltd/",
+    "Location": "House # 272, Lane # 3 (Eastern Road) DOHS Baridhara Dhaka, Dhaka 1206, BD",
+    "Details": "Craftsmen was established on the perfect blend of highly skilled engineers having over a decade of experience providing premium technology solutions to the leading companies across the globe. We are not just a team of software engineers – we’re problem solvers, innovators, and experts in creating reliable, cuting-edge software solutions. With over 20 years of experience working with diverse technologies and applications across Europe and the USA, we know what it takes to deliver results that go beyond expectations.\n\nOur in-house training academy is a testament to our unwavering commitment to excellence, and we pride ourselves on our craftsmanship approach to every aspect of our work.\n\nOur mission is to provide quality software development services to everyone who wants to build the next big thing, without worrying about the technicalities of programming languages and frameworks.\n\nWe provide extension teams consisting of software maestros who are experts in the latest and greatest in technologies which include but are not limited to serverless technologies in various cloud platforms, artificial intelligence, media processing, etc.",
+    "Tech Stack": [
+      "AWS",
+      "Docker",
+      "Javascript",
+      "Kubernetes",
+      "Machine Learning",
+      "NodeJS",
+      "Terraform",
+      "TypeScript",
+      "ReactJS",
+      "GraphQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Creative Soft Technology",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://creativesofttechnology.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Javascript",
+      "PHP",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Daffodil Software Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://daffodilsoft.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/daffodil-software-limited-dsl-/",
+    "Facebook": "https://www.facebook.com/daffodilsoft",
+    "Location": "Daffodil Tower, 102/1, Shukrabad, Mirpur Road, Dhaka-1207, Bangladesh",
+    "Details": "Daffodil Software Ltd. is a custom software services firm based in Bangladesh with the Development and Support Office in Kuala Lumpur, Malaysia. We have extensive experience in many diverse areas of both software development and hardware management along with systems integration.Daffodil Software Ltd.'s Odoo ERP Customization Services – where we transform Odoo ERP into a tailored business powerhouse. Our company is an Odoo partner and we have a team of Odoo certified specialists. future of higher education with IUMS - the Integrated University Management System. IUMS is more than just software; it's your institution's strategic partner in academic excellence and administrative efficiency. With a rich array of academic, administrative, and financial modules, IUMS empowers universities to excel in their educational endeavors.",
+    "Tech Stack": [
+      "ASP.net",
+      "C#",
+      "Java",
+      "Odoo (Python)",
+      "PHP"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Dcastalia Ltd.",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://dcastalia.com",
+    "Career Page": "https://dcastalia.com/career",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "House 91, Road 04, Block B, Banani, Dhaka 1213 Bangladesh",
+    "Details": "Dcastalia is a software development company in Bangladesh that started its journey back in 2009; with the aim to deliver personal, passionate, and tailored services. Over a decade’s operation, we have marked a place of reliability and trustworthiness both nationally and internationally among our clients of different industries.",
+    "Tech Stack": [
+      "Javascript",
+      "Laravel",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "Flutter",
+      "React Native",
+      "Yii",
+      "Magento"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "DevsZone",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://devszone.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/devszone/mycompany/",
+    "Facebook": "https://www.facebook.com/devszone",
+    "Location": "House-717, Road-10, Avenue-3, Mirpur DOHS, Dhaka, Bangladesh",
+    "Details": "We like to introduce ourself as a Information Technology (IT) company. We have also experienced Software Engineer, Web Developer and Graphic Designer to make us feel pressure free to promise any service to our clients. We provide complete web and software development solutions and services such as Web Designing, Web Development, Website Maintenance, Software Development, Machine Learning, SEO, Logo Design, Web Banner Design etc. We are not only design and develop software but also make sure that the software which we design is of worth to our valuable customers.",
+    "Tech Stack": [
+      "Django",
+      "Laravel",
+      "Machine Learning",
+      "MySQL",
+      "PHP",
+      "CodeIgniter",
+      "Interia",
+      "VueJS",
+      "ReactJS",
+      "NextJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Dhrubok Infotech Service Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://dhrubokinfotech.com/",
+    "Career Page": "https://dhrubokinfotech.com/career",
+    "Linkedin": "N/A",
+    "Facebook": "https://www.facebook.com/dhrubokinfotech?mibextid=ZbWKwL",
+    "Location": "Shyamoli, Dhaka",
+    "Details": "Dhrubok Infotech Service Limited is established in 2013, it is a customs  Software Development Company. Dhrubok successfully operating business for 11 years.",
+    "Tech Stack": [
+      "Java",
+      "NextJS",
+      "NodeJS",
+      "ReactJS",
+      "Flutter",
+      "React Native"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Divine-IT Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.divineit.net/",
+    "Career Page": "https://www.divineit.net/about/careers/",
+    "Linkedin": "https://www.linkedin.com/company/divineitlimited/",
+    "Facebook": "https://www.facebook.com/divineit",
+    "Location": "House: 29, Road: 12, Sector: 10, Uttara, Dhaka, Bangladesh",
+    "Details": "Divine IT Limited- A high-tech innovative IT consulting & Software development power house in the road of Information Superhighway structuring international standardized Enterprise Resources Planning (ERP) & IT solutions.\nDivine IT with its dedicated teams render high-quality IT solutions with professional management services of excellence, quality assurance & on-time turnkey automation.\n18 years of working experience with Divine IT",
+    "Tech Stack": [
+      "Django",
+      "Flutter",
+      "Java",
+      "Python",
+      "Spring boot",
+      "ReactJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Dohatec New Media",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://dohatec.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/dohatec-new-media",
+    "Facebook": "N/A",
+    "Location": "Paltan, Gulshan, Bijoy Soroni, Dhaka",
+    "Details": "Single Electronic Government Procurement (e-GP) Portal crosses 600,000 Tenders\nBangladesh crossed 600,000 Tenders on the Electronic Government Procurement (e-GP) Portal for the entire country in June 2022. Of these 409,520 Tenders have been awarded. Achievement of 1403 Government Organizations of all 56 Ministries and \"Central Procurement Technical Unit\" (CPTU), IMED Division, Ministry of Planning, owner and operator of the e-GP System. Dohatec is happy to be part of this success as the Nominated Sub-Consultant.",
+    "Tech Stack": [
+      "ASP.net",
+      "Java",
+      "AngularJS",
+      "Spring boot"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Doodle Inc.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.thedoodleinc.com/",
+    "Career Page": "https://www.thedoodleinc.com/career",
+    "Linkedin": "https://www.linkedin.com/company/doodleinc/",
+    "Facebook": "https://www.facebook.com/doodlei/ ",
+    "Location": "House# 1047, Avenue# 9, Mirpur DOHS, Dhaka-1216, Bangladesh",
+    "Details": "Doodle Inc. is a globally operating tech company providing strategic Technological Solutions to solve complex business problems. We offer custom software solutions for enterprises and also engineer bespoke web applications, mobile applications, cloud solutions, advanced tech, and business intelligence services. Doodle is a Bangladesh-based tech firm having around 10 years of experience in creating state-of-the-art technological solutions for 100s local and international clients.",
+    "Tech Stack": [
+      "Odoo (Python)",
+      "NodeJS",
+      "Javascript",
+      "ReactJS",
+      "AWS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Dream Diver",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://dreamdiver.nl/",
+    "Career Page": "https://dreamdiver.nl/career",
+    "Linkedin": "https://www.linkedin.com/company/dream-diver-nl/",
+    "Facebook": "https://www.facebook.com/dreamdiverit/",
+    "Location": "Monipuripara, Farmgate, Dhaka",
+    "Details": "Dream Diver\" is a IT/Software development company, providing enterprise & customized web applications and mobile software development services to both local and international clients. If you are holding onto an idea for months or years.",
+    "Tech Stack": [
+      "Wordpress",
+      "Apache",
+      "MySQL",
+      "PHP"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "DreamOnline Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://dreamonline.com.bd",
+    "Career Page": "https://dreamonline.com.bd/career",
+    "Linkedin": "https://www.linkedin.com/company/dreamonline-limited",
+    "Facebook": "https://www.facebook.com/DreamOnlineLimited",
+    "Location": "Baridhara J block, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "PHP",
+      "VueJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Durbar Technologies Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.durbartech.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/durbar-technologies-ltd",
+    "Facebook": "https://www.facebook.com/DurbartechLimited",
+    "Location": "Block - B, Rupayan Shelford Tower, Level G 10, 23/6 Khilji Rd, Dhaka 1207",
+    "Details": "Durbar Technologies ltd. is one of the fastest growing tech companies in Bangladesh.",
+    "Tech Stack": [
+      "PHP",
+      "Javascript",
+      "ASP.net"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Dynamic Solution Innovators Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.dsinnovators.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/dsinnovators/mycompany",
+    "Facebook": "https://www.facebook.com/DynamicSolutionInnovators",
+    "Location": "House 177, Lane 2, New DOHS, Mohakhali, Dhaka 1206, Bangladesh",
+    "Details": "Dynamic Solution Innovators, an enterprise software development company based in Dhaka, Bangladesh, has been successfully providing software services in global industry since 2001. DSi is also known for being a great place to work and build a career. DSi teams up with their clients to build next generation products appraised by their customers. At DSi, quality is more important than quantity.",
+    "Tech Stack": [
+      "Java",
+      "Python",
+      "ASP.net",
+      "Javascript",
+      "Ruby",
+      "c++",
+      "SystemVerilog"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Echologyx Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://echologyx.com/",
+    "Career Page": "https://echologyx.com/career/#career-positions-section",
+    "Linkedin": "https://www.linkedin.com/company/echologyx/",
+    "Facebook": "https://www.facebook.com/echologyxltd/",
+    "Location": "(Uttara Branch), Siam Tower, Plot 15, Floor 13, ঢাকা",
+    "Details": "A/B Testing Development, Full Stack & Quality Assurance\nWe provide high-quality development services without costing the world!",
+    "Tech Stack": [
+      "A/B testing",
+      "Python"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "EcoSoftBD IT",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://www.ecosoftbd.com/",
+    "Career Page": "https://www.ecosoftbd.com/careers",
+    "Linkedin": "https://www.linkedin.com/company/2966640/",
+    "Facebook": "https://www.facebook.com/ecosoftbd",
+    "Location": "Dhaka Office: CSL N.A. Sara Tower, Road-21/A, House-05, Nikunja-02, Dhaka-1229 Chattogram Office: F-504, Kolpolok R/A, Bakolia, Chattogram",
+    "Details": "EcoSoftBD IT Ltd. is the leading financial solution provider in Bangladesh. We have revolutionized the stock market industry by providing the first Technical and Fundamental Analysis software with real-time data for DSE and CSE. Since our inception, we have helped thousands of investors save and grow their hard-earned money. Our online share trading platform is the most popular trading platform in Bangladesh. Continuous innovation is our passion and strength. We love making a significant difference in peoples’ lives by providing quality solutions and services. Our customers love us because we listen to them and try our best to fulfill their need.",
+    "Tech Stack": [
+      "ASP.net",
+      "C#",
+      "ReactJS",
+      "AWS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Embedded Logic Operations (ELO)",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://elobyte.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/elobyte/",
+    "Facebook": "https://www.facebook.com/elobyte",
+    "Location": "39, Bir Uttam C.R Dutta Road, Dhaka, Bangladesh",
+    "Details": "Elo is a software development and design company that specializes in building applications that drive digital growth and transforms businesses through innovative technology.",
+    "Tech Stack": [
+      "Flutter",
+      "NextJS",
+      "NodeJS",
+      "ReactJS",
+      "Express.js",
+      "Nuxt.js"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Enlight Solution",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.enlightsolution.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/enlight-solutions-bangladesh/",
+    "Facebook": "https://www.facebook.com/enlightsolutions?mibextid=ZbWKwL",
+    "Location": "Mirpur DOHS",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.NET Core",
+      "Angular"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Enosis Solutions",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.enosisbd.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/enosis-solutions/",
+    "Facebook": "https://web.facebook.com/EnosisSolutions",
+    "Location": "Gulshan 1, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      ".NET",
+      "AngularJS",
+      "NodeJS",
+      "ReactJS",
+      "C#",
+      "Java",
+      "Python"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "EpikTheme",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://epiktheme.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/epiktheme/",
+    "Facebook": "https://www.facebook.com/epiktheme?mibextid=ZbWKwL",
+    "Location": "N/A",
+    "Details": "EpikTheme is a creative agency specializing in building scalable high performance web & mobile application.",
+    "Tech Stack": [
+      "Flutter",
+      "Javascript",
+      "PHP",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Esteem Soft Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "http://esteemsoftbd.com",
+    "Career Page": "https://esteemsoftbd.com/career",
+    "Linkedin": "https://www.linkedin.com/company/esteemsoftbd",
+    "Facebook": "https://www.facebook.com/esteemsoft",
+    "Location": "House # 77, Level # 2, Road # 2, Block # A, Bashundhara R/A, Dhaka-1229 ,Bangladesh.",
+    "Details": "Esteem Soft Limited is a private company founded in 2011. It has won 3 times national ICT awards for its innovative and cutting-edge solutions at Bashundhara R/A, Dhaka, Bangladesh. ARCH Hospital Management ERP software is our leading product in the market.",
+    "Tech Stack": [
+      "LAMP"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Exabyting",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://exabyting.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/exabyting",
+    "Facebook": "https://www.facebook.com/exabytingtech",
+    "Location": "A#7, House# 470, Road# 31, Mohakhali DOHS, 1212",
+    "Details": "Digital transformation solutions will lead your business to success.\nWe are over 50 professionals within dedicated teams solely focused on meeting your business goals. Starting with digital strategy and ending with tailor-made solutions, we help to improve customer experience and grow your business.",
+    "Tech Stack": [
+      "Flutter",
+      "Java",
+      "Python",
+      "ReactJS",
+      "PHP",
+      "NodeJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Excel IT AI",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://excelitai.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/excelitai/",
+    "Facebook": "https://www.facebook.com/excelitai",
+    "Location": "Aftab Nagar",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Laravel",
+      "ReactJS",
+      "PHP"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Eximus Technologies",
+    "Work Type": [
+      "Remote",
+      "Hybrid"
+    ],
+    "Website": "https://www.eximusedu.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/eximus-technologies",
+    "Facebook": "https://m.facebook.com/profile.php/?id=100064032700743",
+    "Location": "Kallyanpur, Dhaka",
+    "Details": "Eximus Technologies' primary product - EximusEdu - is a SaaS based Education Management System, which has been developed from scratch using industry-standard best practices maintaining highest level of quality, robustness, scalability, usability and security. EximusEdu has a significant share of the market in the Education Management System sector, running for 5+ years and having 100+ clients with a user base of 100K+ in total.",
+    "Tech Stack": [
+      "Laravel",
+      "MySQL",
+      "PHP",
+      "VueJS",
+      "AWS",
+      "jQuery"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Field Nation Bangladesh",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://fieldnation.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/field-nation",
+    "Facebook": "https://www.facebook.com/fieldnationbangladesh",
+    "Location": "Uttara, Dhaka",
+    "Details": "The Field Nation marketplace is exactly what service companies need to find the right people to do the right jobs at the right time.",
+    "Tech Stack": [
+      "PHP",
+      "Javascript"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "FIGLAB",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://figlab.io",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Suite 5C, Haque Chamber, 89/2 West Panthapath, Dhaka 1215",
+    "Details": "FIGLAB builds exceptional web applications. Our product-focused teams help brands, organizations, and startups ideate and launch digital products with a fully aligned process that puts users first.",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "MySQL",
+      "ReactJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "FinSource Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.finsource.net/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/finsource.limited/",
+    "Facebook": "https://www.facebook.com/FinSourceLimited/",
+    "Location": "Mohakhali, Dhaka",
+    "Details": "FinSource Limited is one of the growing US independent retirement service providers of Bangladesh. We are a FinTech company working as an offshore unit of a leading US Pension Plan TPA. We have an in-house software team working for development, upgrade & integration of third-party CRM systems, and other fintech solution used by the company.",
+    "Tech Stack": [
+      "ReactJS",
+      ".NET"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "FixoLab",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://fixolab.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/fixolab/",
+    "Facebook": "https://www.facebook.com/FixoLab/",
+    "Location": "Feni, Bangladesh",
+    "Details": "FixoLab builds creative things on the internet. Websites, products, and services that make people's lives more productive.",
+    "Tech Stack": [
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Free pixel limited",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "N/A",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/free-pixel-games-ltd/",
+    "Facebook": "N/A",
+    "Location": "Rupayan",
+    "Details": "Android app games development company. Fully remote,hubrid. Very good work culture.",
+    "Tech Stack": [
+      "Game Development",
+      "App Development"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Frontier Semiconductor Bangladesh",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://frontiersemi.com/center/home.php",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "ECB, Dhaka Cantonment",
+    "Details": "Frontier Semiconductor (FSM), offers a range of advanced metrology products and solutions for semiconductor, LED, Solar, FPD, Data Storage and MEMS applications. We have over 25 years experience in stress measurement, film adhesion testing, wafer topography metrology, and electrical characterization. Our latest offerings include unique technology to meet the metrology needs of 3DIC manufacturing and to monitor stress of large flat panels.",
+    "Tech Stack": [
+      "MFC C++",
+      "Image-Processing",
+      "CUDA",
+      "System Programming"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Fronture Technologies Limited",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.fronturetech.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/fronture/",
+    "Facebook": "N/A",
+    "Location": "Moghbazar, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.net",
+      "C#",
+      "Flutter",
+      "Java",
+      "Javascript",
+      "Kotlin",
+      "Laravel",
+      "NodeJS",
+      "PHP",
+      "TypeScript",
+      "ReactJS",
+      "NextJS",
+      "VueJS",
+      "React Native"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Future Station Ltd.",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://futurestation.net",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/future-station",
+    "Facebook": "https://www.facebook.com/FutureStationLtd",
+    "Location": "N/A",
+    "Details": "Our vertical solution opens the door to unwavering collaboration as the skills flow into the business workflow. Our endeavor is to take the future world one step further.",
+    "Tech Stack": [
+      "Laravel"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Genuity System Ltd",
+    "Work Type": [
+      "Hybrid",
+      "On site"
+    ],
+    "Website": "https://www.genuitysystems.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/genuitysystems/mycompany",
+    "Facebook": "https://www.facebook.com/genuitysystems",
+    "Location": "Mirpur-11, Dhaka, Bangladesh",
+    "Details": "Genuity Systems is to provide the community with the most innovative, state-of-the-art, and comprehensive communications and information technology products.",
+    "Tech Stack": [
+      "Android",
+      "iOS",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "VueJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "GigaTech",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://gigatechltd.com/",
+    "Career Page": "https://gigatechltd.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/giga-tech/",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Glossy IT",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.glossyit.com",
+    "Career Page": "https://www.glossyit.com/careers",
+    "Linkedin": "https://www.linkedin.com/company/glossyit",
+    "Facebook": "https://www.facebook.com/GlossyIT",
+    "Location": "Mirpur Dohs, Dhaka",
+    "Details": "Glossy IT is a trusted global provider of IT solutions and services, including web design and development, graphic design, branding, video and photo editing, and digital platform services. With 13+ years of experience and a client base of 1850+ businesses worldwide, we offer innovative, cost-effective solutions to meet our client’s requirements.",
+    "Tech Stack": [
+      "Wordpress",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Graphland",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://www.graphland.dev/",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "Graphland is a software company that specializes in providing custom web and mobile app solutions to businesses of all sizes. With a team of experienced developers, cutting-edge technology, and a commitment to customer satisfaction, Graphland delivers high-quality, innovative solutions to empower businesses to succeed in the digital world. From small businesses to large enterprises, Graphland is a reliable partner for any company looking to improve its online presence and achieve its business goals.",
+    "Tech Stack": [
+      "NodeJS",
+      "ReactJS",
+      "Flutter",
+      "VueJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Grit Technologies Limited",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "N/A",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/gritcorp",
+    "Facebook": "N/A",
+    "Location": "Kawran Bazar, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Python",
+      "TypeScript",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "HawkEyes Digital Monitoring Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.hedigital.tech/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/hedigital-tech",
+    "Facebook": "N/A",
+    "Location": "2nd Floor, House 5, Road 12, Sector 1, Uttara, Dhaka 1230, Bangladesh",
+    "Details": "HawkEyes Digital Monitoring Ltd is quintessentially a software solution provider. The company's core objective is to provide tailored solution & service to clients creating a unique edge for them in the market and ensure a tangible business gain. HawkEyes initiated with a unique offering for process automation to companies since 2015. Till date we have served several large MNCs with our innovative solution. We are based out of Dhaka, Bangladesh but have affiliated presence in India.",
+    "Tech Stack": [
+      "PHP",
+      "Python",
+      "NodeJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Hishabee Technology Ltd.",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "N/A",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/hishabee-technologies-limited",
+    "Facebook": "https://www.facebook.com/hishabee.bd",
+    "Location": "Level 2, 1/145 Green Rd, Dhaka 1215",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Javascript",
+      "Kotlin",
+      "PHP"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "HR SOFT BD",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "N/A",
+    "Career Page": "http://hrsoftbd.com/site/career",
+    "Linkedin": "https://www.linkedin.com/company/hrsoftbd",
+    "Facebook": "https://www.facebook.com/hrsoftbd",
+    "Location": "P-7, Nurjahan Road, Mohammadpur, Dhaka 1207",
+    "Details": "Web Design and Development, Software development, Mobile App Development, SMS Marketing, OMR solution, Ballot Counting Software, Voice Call, Email Marketing & Domain Hosting Sale Company.",
+    "Tech Stack": [
+      "Laravel",
+      "PHP",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Hyperlapse Inc",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://hyperlapse.tech",
+    "Career Page": "https://career.hyperlapse.tech",
+    "Linkedin": "https://www.linkedin.com/company/hyperlapse/",
+    "Facebook": "https://www.facebook.com/hyperlapseofficial",
+    "Location": "Green Landmark Tower, 12th Floor, 129 Kalabagan, Mirpur Road, Dhaka 1205, Dhaka, Bangladesh, Dhaka, Bangladesh",
+    "Details": "Hyperlapse is a Digital product-based company that specializes in developing products for Startup business and productivity. We are passionate about open-source code development. We aim to deliver world-class industry innovative solutions and provide quality support that users can completely rely on.",
+    "Tech Stack": [
+      "Flutter",
+      "Javascript",
+      "NestJS",
+      "NextJS",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "iBOS Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://ibos.io/",
+    "Career Page": "https://ibos.io/career/",
+    "Linkedin": "https://www.linkedin.com/company/iboslimited/",
+    "Facebook": "https://www.facebook.com/iboslimited",
+    "Location": "6/2 Kazi Nazrul Islam Road, Lalmatia, Mohammadpur, Dhaka-1207.",
+    "Details": "iBOS Limited is a global software development and IT services-oriented company providing customized software development solutions backed by innovative & cutting-edge technology.\n\n\nA Concern of Akij Group stands proudly as one of the largest conglomerates of Bangladesh. Its high-quality products are already enjoyed by millions of people around the globe. The top 15 industrial units are operating under its umbrella, including FMCG, printing & packaging, textiles, hand board, pharmaceutical, leather processing, and real-estate business, catering jobs for more than 37,000 people in various categories. Akij also provides services in healthcare, information, and communication technology with a turnover of 89 billion Taka.\n\n\nProviding local and Global IT Solutions, holding an impressive customer retention rate of more than 90%, thanks to our team of 100+ top-notch professionals. To help clients get the most value from data, we combine modern approaches with proven results, functional and analytical knowledge.",
+    "Tech Stack": [
+      "ASP.net",
+      "React Native",
+      "ReactJS",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Imranslab",
+    "Work Type": [
+      "On site",
+      "Remote"
+    ],
+    "Website": "https://www.imranslab.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/74931743/",
+    "Facebook": "https://www.facebook.com/imranslab.dev/",
+    "Location": "N/A",
+    "Details": "imranslab is a versatile software company that specializes in software engineering, offering a broad spectrum of services from advanced IGCSE study programs to cutting-edge programming. With deep expertise in Python, Java, and Java Selenium, the company also navigates the latest in technology with proficiency in Dart and Go, catering to a diverse array of software development needs.",
+    "Tech Stack": [
+      "Python",
+      "Selenium",
+      "Automation"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Inflack Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://inflack.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/inflack-limited/",
+    "Facebook": "N/A",
+    "Location": "Baridhara J block",
+    "Details": "N/A",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "NodeJS",
+      "VueJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "iNiLabs",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://inilabs.net",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/14437981",
+    "Facebook": "https://www.facebook.com/inilabs",
+    "Location": "Mirpur 2, Dhaka, Bangladesh",
+    "Details": "iNiLabs is a software company that enables businesses to connect with their customers in more meaningful ways. We provide a suite of cloud-based software tools that allow businesses to create and manage their organizations. We also offer a variety of services to help businesses get the most out of our products, including implementation, training, and support. Our goal is to help businesses connect with their customers in more meaningful ways, so they can continue to grow and succeed.",
+    "Tech Stack": [
+      "Laravel",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Insource Software Solution",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://insource.com.bd",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "https://www.facebook.com/insourcesoftwaresolution",
+    "Location": "House No: 1080, Gaushia Garage Road, North Balubari , Dinajpur Sadar",
+    "Details": "Insource Software Solution is a custom software development company that specializes in delivering innovative solutions for its clients. The company’s mission and vision are the driving forces behind its success and are reflected in every aspect of its operations.",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "VueJS",
+      "Wordpress",
+      "OpenCart"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "InterCloud Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.intercloud.com.bd",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/intercloud-limited?trk=blended-typeahead",
+    "Facebook": "facebook.com/intercloudlimited",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Interlink Tech Soft Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.intertechbd.com",
+    "Career Page": "https://www.intertechbd.com/about/career",
+    "Linkedin": "https://www.linkedin.com/company/intertechbd-ict",
+    "Facebook": "https://www.facebook.com/intertechbd",
+    "Location": "86/3, New Eskaton, 4th Floor, Dhaka 1000 (Beside Rupayan Trade Centre-Banglamotor)",
+    "Details": "Interlink Tech Soft Limited is a leading provider of innovative technology solutions to businesses across industries. Since its founding in 2013, the company has established a reputation for excellence in software development, web development, mobile application development, e-commerce solutions, and cloud-based solutions. Interlink Tech Soft Limited is headquartered in Dubai, United Arab Emirates, with additional offices in the United Kingdom and the Bangladesh.",
+    "Tech Stack": [
+      "ASP.net",
+      "C#",
+      "Laravel",
+      "PHP",
+      "NodeJS",
+      "ReactJS",
+      "TypeScript",
+      "AngularJS",
+      "Microservices"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Invincix Private Solution Ltd.",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://www.invincix.com",
+    "Career Page": "https://www.invincix.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/invincix",
+    "Facebook": "https://www.facebook.com/GenInvinci",
+    "Location": "Bhubaneswar, ODISHA, India",
+    "Details": "INVINCIX is a software engineering and product development firm focused on quality and usable engineering developments that meets expectations of the customer. We specialize in end-to-end enterprise product and application development, mobile application development, data analytics, and cloud independent deployment. \n\nWe believe in focusing on customer's processes and key problem statements, which will in turn help us evolve a newer approach. The objective is to replace and improve existing costs and technology to provide higher returns on the investment. This approach aims to manage change gracefully for our customers. A cutting-edge delivery model is a standout option for us to deliver with a difference that will ensure to increase the pace and quality of the software. The quick turnaround spun by our approach provides an exciting value proposition to our customers even in IT budget constraints.\n\nWe emphasise our delivery standard as a key principle to the organisation. Top management takes a clear review of every delivery and client partners on an agile basis to ensure business objectives and return of investment is ensured. \n \nOur flexibility in delivery methods makes us unique in different phases of a delivery cycle. The key delivery methods we adopt are “Waterfall delivery method for key services assignments”, “Agile and Scrum methods and framework for strategic product development”, “Business objective driven delivery model is a mix of a waterfall and agile delivery model,” and finally, a custom delivery model can be designed with our experience to meet the demand.",
+    "Tech Stack": [
+      "Machine Learning",
+      "MEAN",
+      "MERN",
+      "PHP",
+      "Laravel",
+      "NestJS",
+      "Odoo (Python)"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "JBRSOFT",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://jbrsoft.com",
+    "Career Page": "https://jbrsoft.com/career",
+    "Linkedin": "https://www.linkedin.com/in/jbrsoft-it-firm-a200ab187/",
+    "Facebook": "https://www.facebook.com/jbrsoft/",
+    "Location": "House 18, Road 17, Nikunja 2, Khilkhet, Dhaka 1229",
+    "Details": "Since its inception in 2015, JBRSOFT has been a beacon of entrepreneurial spirit, dedicated to crafting innovative and practical software solutions tailored to the diverse needs of its clients. With a commitment to delivering unparalleled services, JBRSOFT has emerged as a trailblazer in the realm of software development, specializing in a wide array of domains including Enterprise Resource Planning (ERP), IT consulting, Software Testing and Quality Assurance, and cutting-edge web and mobile application development.\n\nThe constant commitment to client satisfaction is at the foundation of JBRSOFT's philosophy. Due to the company's entrepreneurial spirit and ability to quickly adjust to clients' changing needs, it has a flexible and proactive approach. By fostering a collaborative environment within its team, JBRSOFT ensures that each project is treated with utmost attention and creativity, resulting in solutions that not only meet project objectives but also fit seamlessly within clients' budgetary constraints.",
+    "Tech Stack": [
+      "Java",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "ASP.net"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Kawaii Advanced Technology and Solution Ltd.",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://kawaiibd.com/",
+    "Career Page": "https://kawaiibd.com/career/",
+    "Linkedin": "https://www.linkedin.com/in/dewan-samir-13232a1b7/",
+    "Facebook": "https://www.facebook.com/profile.php?id=61550506239595",
+    "Location": "Banasree",
+    "Details": "Kawaii Advanced Technology Solutions (KATS) is a cutting-edge Software firm based in Bangladesh, equipped with state-of-the-art infrastructure and updated technologies. Our company prides itself on fostering a secure and collaborative environment conducive to innovative software development.\nWith a stringent security protocol in place, we ensure the confidentiality and integrity of our clients' projects at every stage of development. KATS is at the forefront of driving advancements in the global IT sector, aiming to contribute to the betterment of society through technological innovation.\nAt KATS, we are dedicated to nurturing young talent, providing ample opportunities for aspiring developers to harness their skills and creativity. Many talented individuals have already joined our team, contributing to various projects in their early stages. We offer a diverse pool of IT engineers tailored to meet the unique requirements of our clients, striving to exceed their expectations at every turn.",
+    "Tech Stack": [
+      "NodeJS",
+      "ReactJS",
+      "NextJS",
+      "NestJS",
+      "PostgreSQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Kintsugi AI",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://trykintsugi.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/kintsugi-ai/",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "Sales tax compliance has been a painful, manual, and disconnected process that slows down millions of companies. At Kintsugi we are going to change how the world thinks about sales tax through innovation and Al.",
+    "Tech Stack": [
+      "Python",
+      "Javascript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Kite Games Studio Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.kitegamesstudio.com",
+    "Career Page": "https://www.kitegamesstudio.com/#career",
+    "Linkedin": "https://www.linkedin.com/company/kite-games-studio/",
+    "Facebook": "https://www.facebook.com/kitegamesstudio",
+    "Location": "House No. 283, Road No. 19/C, Mohakhali DOHS, Dhaka, Bangladesh",
+    "Details": "We are a team of tech enthusiasts who like to develop ground breaking apps for iOS & Android. Kite Games Studio was founded in 2014 with a vision of developing softwares & games with bleeding edge technology. We have millions of users all around the globe & always working hard to make the most remarkable apps for our beloved users. So, despite all our hard work, we are always researching on the most tough problems to solve & looking forward to change the world a bit all the way from Bangladesh.",
+    "Tech Stack": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Kolpolok",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://kolpolok.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://bd.linkedin.com/company/kolpolok-limited",
+    "Facebook": "https://www.facebook.com/kolpoloklimited/",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "KuiperZ",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://kuiperz.io",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/kuiperz",
+    "Facebook": "https://www.facebook.com/kuiperz.io",
+    "Location": "Lalmatia, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "PHP",
+      "Javascript"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Lantabur Softech",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://lantabur-softech.vercel.app",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/lantabur-softech",
+    "Facebook": "https://www.facebook.com/LantaburSoftech",
+    "Location": "Rayer Mohol, Boyra, Khulna",
+    "Details": "At Lantabur Softech, we're committed to delivering innovative solutions and transforming ideas into reality. Our services encompass: \nCustom Software Development: Tailored solutions that meet your unique business needs. \nApp Development: Crafting mobile and web apps that engage and captivate your audience. \nWeb Design: Creating visually stunning and user-friendly web interfaces. \nSaas Business Building: Partnering with you to bring your Saas business dreams to life. We're not just a software company; we're digital architects, and we craft experiences that drive success.",
+    "Tech Stack": [
+      "MERN",
+      "NextJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Logic Software Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.logicsoftbd.com/",
+    "Career Page": "https://www.logicsoftbd.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/logicsoftbd",
+    "Facebook": "https://www.facebook.com/logicsoftwareltd/",
+    "Location": "Flat - A2, House - NWD 4B, Road - 62, Gulshan - 2 , Dhaka - 1212, Bangladesh.",
+    "Details": "Logic has a team consisting of 178+ members and is dedicated to maximizing the performances of our partners. When Logic takes upon the challenge of providing services to the clients, we prioritize the needs, requirements and overall specifications of our clients. Logic always refers to its clients as “partners”, as we believe, the success of our partners translates into our success. The core management team of Logic has a core message that includes the values of our company.",
+    "Tech Stack": [
+      "PHP",
+      "Oracle"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Lomeyo LLC",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://lomeyo.com",
+    "Career Page": "https://lomeyo.com/career",
+    "Linkedin": "https://www.linkedin.com/company/lomeyo",
+    "Facebook": "https://www.facebook.com/lomeyo.hq",
+    "Location": "N/A",
+    "Details": "Lomeyo is a team of creative minds working hard to build products and services that will add value to people’s lives around the world. We have achieved great success within a short period of time. Apart from company growth, we also focus on work-life balance, personal growth, and enjoying unlimited cups of coffee.",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "Livewire"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Madina IT",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://madina-it.com",
+    "Career Page": "https://madina-it.com/careers.php",
+    "Linkedin": "https://www.linkedin.com/company/madinait",
+    "Facebook": "https://www.facebook.com/MadinaITOfficial",
+    "Location": "14 No Sontek Main Road, Dania, Jatrabari, Dhaka - 1236",
+    "Details": "Madina IT is an International Web Development, Software Development, Domain Name Registration, Web hosting and offering cheap services at an affordable cost. We have US/UK/SG/FIN/BDIX based powerful dedicated web server.",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Mediasoft Data Systems Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://mediasoftbd.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.net",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Mevrik Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://www.mevrik.com/",
+    "Career Page": "https://www.mevrik.com/career",
+    "Linkedin": "https://uk.linkedin.com/company/mevrik",
+    "Facebook": "https://www.facebook.com/mevrikdcx",
+    "Location": "Mirpur DOHS, Dhaka",
+    "Details": "Mevrik is an AI powered all-in-one platform to connect, engage and retain customers in digital channels",
+    "Tech Stack": [
+      "Python",
+      "PHP",
+      "ReactJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Namespace IT",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.namespaceit.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/namespaceit/",
+    "Facebook": "https://www.facebook.com/namespaceitcom",
+    "Location": "House: 13, Road: 11, Sector 11, Uttara, Dhaka",
+    "Details": "NamespaceIT offers the best solution for your desired projects. Our services include consulting, analyzing, developing and deployment also by providing maintenance and support afterwards.",
+    "Tech Stack": [
+      "Deep Learning",
+      "Django",
+      "Generative AI",
+      "Laravel",
+      "Machine Learning",
+      "NestJS",
+      "NextJS",
+      "Python",
+      "Javascript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Nerddevs Ltd",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://nerddevs.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/nerddevs",
+    "Facebook": "https://www.facebook.com/nerddevs",
+    "Location": "Banasree, Dhaka",
+    "Details": "Founded in 2015, NerdDevs provides world-class software to its customers worldwide.\nTestReach is one of our Major clients who is now a pioneer in online assessment. Organizations like British Council, ACCA, CIPS, and iSQI use their platform to take exams. NerdDevs has been the technical partner since the beginning, and it has been going strong till now.\n\nWe built a texting app where users send thousands of messages every day. It has been on app stores for a few years now in the USA market. It is named as Second Texting Number.\n\nWe use React, Vue.js, Flutter, Node.js, Next.js, MongoDB, REDIS, Postgres, AWS, Nginx, etc., for developing solutions for our clients. We have high-quality, agile-minded engineers who focus on good processes and better quality. We follow scrum, so customers constantly get updated frequently. The process has always been a critical aspect of their work. So if you want someone to build any kind of project(small/large) with quality, a well-defined development process, and future-proof, NerdDevs is an option.",
+    "Tech Stack": [
+      "MongoDB",
+      "NodeJS",
+      "PostgreSQL",
+      "ReactJS",
+      "TypeScript",
+      "VueJS",
+      "Flutter",
+      "AWS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Nifty Coders Pvt. Ltd.",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://niftycoders.com",
+    "Career Page": "https://niftycoders.com/career",
+    "Linkedin": "https://www.linkedin.com/company/nifty-coders",
+    "Facebook": "https://www.facebook.com/niftycodersbd",
+    "Location": "H-10, Rd No. 19/A, Banani, Dhaka 1212",
+    "Details": "Startup",
+    "Tech Stack": [
+      "NextJS",
+      "ReactJS",
+      "Django",
+      "FastAPI",
+      "AngularJS",
+      "ASP.net",
+      "DevOps"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Nogor solutions limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://nogorsolutions.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Gulshan, niketon",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Ollyo",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://ollyo.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://bd.linkedin.com/company/ollyo",
+    "Facebook": "https://www.facebook.com/ollyohq",
+    "Location": "1 Quantum Drive, Patira, Dhaka 1229",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Javascript",
+      "ReactJS",
+      "Joomla",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Optimizely",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://optimizely.com/",
+    "Career Page": "https://careers.optimizely.com/",
+    "Linkedin": "https://www.linkedin.com/company/optimizely",
+    "Facebook": "https://www.facebook.com/lifeatoptimizelydhaka",
+    "Location": "Gulshan 2",
+    "Details": "The all-in-one system for marketing—purpose-built to help teams create & optimize personalized digital experiences, fast",
+    "Tech Stack": [
+      "NodeJS",
+      "Python",
+      "ReactJS",
+      "AWS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Orbitax Bangladesh Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.orbitax.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/orbitax/",
+    "Facebook": "https://www.facebook.com/OrbitaxBangladesh",
+    "Location": "Level-8, RAOA, VIP Road, Mohakhali",
+    "Details": "Orbitax is committed to providing high value, low cost tax research, management & planning solutions.",
+    "Tech Stack": [
+      ".NET",
+      "Angular",
+      "Microservices"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Pathao",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://pathao.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/pathao",
+    "Facebook": "https://web.facebook.com/pathaobd",
+    "Location": "Gulshan-2, Dhaka",
+    "Details": "Pathao is the fastest growing technology company in Bangladesh solving some of the country’s most challenging problems in logistics and transportation. We are dreamers, scientists, operators, and entrepreneurs. Our culture is progressive, non-hierarchical, meritocratic, and collegial. We are looking for high achievers who will go above and beyond their job descriptions to fulfil a shared vision. If you are entrepreneurial, seek to change society with technology, and want to super-charge your career out of the regular 9 to 5, then Pathao is the place for you.",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Pimjo",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://pimjo.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/pimjo/",
+    "Facebook": "https://facebook.com/PimjoHQ",
+    "Location": "N/A",
+    "Details": "A digital product studio - specializes in creating innovative tools and resources that are designed to simplify the lives of startups, developers and business.",
+    "Tech Stack": [
+      "Express.js",
+      "NextJS",
+      "NodeJS",
+      "PostgreSQL",
+      "AdonisJS",
+      "Tailwind CSS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "PlacoVU, Inc",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://placovu.com/",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [
+      ".NET",
+      "Javascript",
+      "C#",
+      "Java"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Portonics Limited",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://portonics.com",
+    "Career Page": "https://portonics.com/career",
+    "Linkedin": "https://www.linkedin.com/company/portonics",
+    "Facebook": "https://www.facebook.com/portonics",
+    "Location": "Gulshan-1, Dhaka",
+    "Details": "Portonics is well known for stalwart integrity and keen attention to detail. We have a proven track record of 10+ years of upholding clients’ satisfaction with the best practices and mutual trust with some of the top brands globally. \n\nWe started off as a boutique startup in Utah, USA, now Portonics is a diverse team of 100+ highly talented and dynamic individuals working in Bangladesh, Thailand, Myanmar, UK and the USA. We work across a wide range of disciplines and industries, and strive for taking up any challenge in any corner of the world.\n\nWhile building a diverse portfolio, we are also a leading expert with cutting edge technologies and global compliances in the Telecommunications and FinTech industries.",
+    "Tech Stack": [
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "VueJS",
+      "Swift",
+      "Kotlin",
+      "EFK",
+      "Kubernetes",
+      "Golang"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Pridesys IT Ltd.",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://pridesys.com/",
+    "Career Page": "https://pridesys.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/pridesys-it-ltd/mycompany/",
+    "Facebook": "https://www.facebook.com/Pridesys",
+    "Location": "Kawran Bazar, Dhaka",
+    "Details": "Pridesys has focused on ERP product development and have long track record of successful implementation of own developed ERP product for Trading Business, Service Business & Manufacturing Industries Specially e- Governance, Garments/RMG (Finishing, Dyeing, Knitting, Woven, Washing, Cutting, Planning), HealthCare Industries, Education Industries, Telecommunication and other many more industries and sector of Local, foreign & International countries/Organization as well.",
+    "Tech Stack": [
+      "PHP",
+      "Java",
+      "ASP.net"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Progoti Systems Ltd.",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.tallykhata.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/tallykhata/",
+    "Facebook": "https://www.facebook.com/TallyKhata",
+    "Location": "Banani",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Java",
+      "Python",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Programming Hero",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://www.programming-hero.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/programminghero/",
+    "Facebook": "https://www.facebook.com/programmingHero",
+    "Location": "N/A",
+    "Details": "Programming Hero is an online platform dedicated to providing accessible and comprehensive programming education, aiming to equip individuals with the skills to transform their lives.\n\nTheir mission:\n\nDemocratize coding education: They believe everyone deserves access to high-quality, affordable learning resources, regardless of background or experience.\nEmpower individuals: By equipping individuals with coding skills, they aim to open doors to new career opportunities and personal growth.\nWhat they offer:\n\nCourse catalog: They offer a range of courses, catering to various levels, from absolute beginners to those seeking advanced knowledge.\nBeginner-friendly options: They provide introductory courses in web development, a popular entry point for many aspiring programmers.\nAdvanced learning: They offer in-depth courses on computer science fundamentals and advanced programming concepts.\nLearning approach: They emphasize a practical and engaging learning experience, combining video lectures with hands-on exercises and projects.\nSupport system: They provide dedicated support through:\nLive sessions: Learners can access live Q&A sessions with instructors three times a day.\nGuaranteed response: They aim to answer all student questions within 10 hours.\nJob assistance: They offer career guidance and support with dedicated job placement managers to help students land their desired positions.",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "QuantumCloud",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://www.quantumcloud.com/",
+    "Career Page": "https://www.quantumcloud.com/career/",
+    "Linkedin": "https://www.linkedin.com/in/quantumcloud/",
+    "Facebook": "https://www.facebook.com/QuantumCloud/",
+    "Location": "Asad Ave Mohammadpur",
+    "Details": "QuantumCloud is a high end, full service web and mobile app development studio. Established in 2002, we are pioneer in providing superior solutions for small to large corporate companies; offshore and local. Quality deliverable and customer satisfaction are not simply a result of our technological prowess. It is a culmination of years of mastering skills and working hand-in-hand with clients to maximize the investment in their online business efforts.",
+    "Tech Stack": [
+      "LAMP"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Riseup Labs",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://riseuplabs.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/riseuplabs",
+    "Facebook": "https://www.facebook.com/riseuplabs?v=feed",
+    "Location": "Floor-06, Tropical Alauddin Tower, Plot No-32/C, Road-2, Sector-3, Uttara, Dhaka-1230",
+    "Details": "Riseup Labs is an ISO 9001 & 27001 certified next-generation global IT service and technology solution provider company that helps enterprises reimagine their business and navigate their digital transformation.",
+    "Tech Stack": [
+      "Django",
+      "Laravel",
+      "NextJS",
+      "NodeJS",
+      "C#",
+      "Unity"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Rokomari.com",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.rokomari.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/rokomari-com",
+    "Facebook": "https://www.facebook.com/rokomari",
+    "Location": "2/1/E, Eden Center, Arambag, Motijheel, Dhaka-1000",
+    "Details": "Rokomari.com (Bengali: রকমারি.কম) or Rokomari dot com is a Bangladeshi e-commerce site. It officially launched on 19 January 2012. Initially, it started selling only books, but now sells DVD, video tutorial, sporting goods, Onnorokom Science boxes (science testing kits), calculator, watch, pendrive, computer accessories, stationery and gift items. Users can order from the website, from mobile apps.[2][3][1]\n\nRokomari operates as a marketplace. It works with publishers who sell their books on this platform. It does not publish any of the books it sells. Most of the books in available in this marketplace are written in Bengali and English, and a small number of books of other languages can be found here.",
+    "Tech Stack": [
+      "Spring boot",
+      "Javascript",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "RRDevs",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://rrdevs.net",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/rrdevs",
+    "Facebook": "https://www.facebook.com/rrdevscompany",
+    "Location": "Pabna, Bangladesh",
+    "Details": "We develop custom WordPress websites that meet all of your functionality requirements and stand out from the competition with unique design and branding. We work for our clients and build themes for Themeforest.",
+    "Tech Stack": [
+      "Web design",
+      "HTML",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Samsung R&D Institute Bangladesh",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://research.samsung.com/srbd",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "https://maps.app.goo.gl/5YVNVYfKs31cP4VX6",
+    "Details": "SRBD is a major contributor to the Samsung's Galaxy Ecosystem through application and service development for Mobile/Tablets, Wearables, and PCs.",
+    "Tech Stack": [
+      "Android",
+      "ASP.net",
+      "C#",
+      "Java",
+      "Kotlin",
+      "c++",
+      "Embedded systems",
+      "Objective-C"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Satisfyhost",
+    "Work Type": [
+      "On site",
+      "Remote"
+    ],
+    "Website": "https://satisfyhost.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/satisfyhost/",
+    "Facebook": "https://www.facebook.com/SatisfyHost/",
+    "Location": "S/16, Sector 7, New Town, Jashore 7401",
+    "Details": "SatisfyHost is a comprehensive and dynamic web hosting company that was established in the year 2012. Founder had a clear aim - to deliver quality services round the clock at affordable prices. He have extensive experience and knowledge about the web hosting industry and are ready to set a dynamic tech revolution.\nThe founder realized that there is a vacuum when it comes to fast, reliable and cost-effective web hosting solutions due to the challenges faced by the businesses with their web hosting solutions. Keeping in mind all the pitfalls present in the market, they started this venture and have successfully executed strategic plans to deliver remarkable web hosting solution for their customers.",
+    "Tech Stack": [
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Sazim",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.sazim.io/",
+    "Career Page": "N/A",
+    "Linkedin": "https://bd.linkedin.com/company/sazim",
+    "Facebook": "https://www.facebook.com/sazim.io/",
+    "Location": "House #3, Road No. 11, Banani. (Top floor)",
+    "Details": "Sazim is a new tech startup that is affiliated with clients in the global space. Its goal is to utilize emerging technologies to build and maintain innovative products that will benefit and make an impact in the community.\nWe tackle problems in a large part of the software tech space starting from application development across different platforms to operations and security. Shipment of quality code, hard work and innovation are principles engrained in the Sazim culture and our doors are open to anyone who wants to make an impact in the tech community.",
+    "Tech Stack": [
+      "ReactJS",
+      "NextJS",
+      "NestJS",
+      "PostgreSQL",
+      "Ruby On Rails"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "SEBPO",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://sebpo.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Selefe Limited",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "http://selefe.com/",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "https://web.facebook.com/selefeofficial",
+    "Location": "Bonosree",
+    "Details": "We are a Bangladeshi Group Buying Platform that allows users to buy together and save together with fastest delivery, connecting farmers with consumers directly making it a more interactive and engaging platform",
+    "Tech Stack": [
+      "Laravel",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "SELISE Digital Platforms",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.selisegroup.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/selise",
+    "Facebook": "N/A",
+    "Location": "House 5, MIDAS Center, Secure Link Services BD Ltd, Road No 16, Dhaka 1209",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ASP.net",
+      "AngularJS",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Shadhin Music",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.shadhinmusic.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/shadhin-music/mycompany/",
+    "Facebook": "N/A",
+    "Location": "Panthapath",
+    "Details": "Shadhin Music is a music streaming platform in Bangladesh. Our goal is to win the hearts of 300 million Bangla-speaking users worldwide",
+    "Tech Stack": [
+      "ASP.net",
+      "Java",
+      "Javascript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Shanghai BDCOM Information Technology Co., Ltd. (Bangladesh office)",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.bdcom.cn",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/bdcom1994/mycompany",
+    "Facebook": "N/A",
+    "Location": "Rangs Paramount-2, Level-2, Block-K, Plot-11, Road-17, Banani, Dhaka-1213",
+    "Details": "Founded in 1994 and headquartered in Shanghai Zhangjiang Hi-tech Park; Top-class network products & solutions provider with 4 world-class factories serving a great number of global partners. In Bangladesh, they open their first overseas R&D center.",
+    "Tech Stack": [
+      "Embedded systems"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "SHAPERK",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://shaperk.com",
+    "Career Page": "https://shaperk.com/contact",
+    "Linkedin": "https://www.linkedin.com/company/shaperk/",
+    "Facebook": "https://facebook.com/theshaperk/",
+    "Location": "Chittagong",
+    "Details": "We are a Creative agency, Vision Every company is performing best shape in online. Mission Helping businesses to find the perfect and most successful strategy, to be online.",
+    "Tech Stack": [
+      "Golang",
+      "PHP",
+      "Laravel",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Shellbeehaken Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://shellbeehaken.com",
+    "Career Page": "N/A",
+    "Linkedin": "www.linkedin.com/company/shellbeehaken",
+    "Facebook": "www.facebook.com/shellbeehaken",
+    "Location": "Level 6 & 7, House 1077, Road 6A, Avenue 8, Mirpur DOHS, Dhaka 1216",
+    "Details": "ShellBeeHaken is a dev shop that specializes in customized software solutions development. As a product-based company, we have a unique customer-centric task management philosophy. We take pride in working with individuals who share similar ideologies with us. Within a short time, we were able to produce software for world-famous brands like Toyota, Fujitsu, Nagase, N-village, CCC, etc. Now we are working on a couple of SaaS-based exciting startup products. We have a perpetual startup spirit that differentiates us from others.",
+    "Tech Stack": [
+      "NodeJS",
+      "NextJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Sicunet Inc.",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.sicunet.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/sicunet-inc",
+    "Facebook": "N/A",
+    "Location": "Head Office:Massachusetts, USA. 129A Morgan Drive, Norwood MA 02062.",
+    "Details": "Networkable Access Control Platform",
+    "Tech Stack": [
+      "Python",
+      "CPP",
+      "TypeScript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Silicon Orchard Ltd",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://siliconorchard.com",
+    "Career Page": "https://siliconorchard.com/career",
+    "Linkedin": "https://www.linkedin.com/company/6576809",
+    "Facebook": "https://www.facebook.com/siliconorchard",
+    "Location": "Mirpur 11, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "NodeJS",
+      "PHP",
+      "VueJS",
+      "ReactJS",
+      "MySQL",
+      "Blockchain"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Softify Technologies",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://softifytech.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/softifytechnologies/mycompany/",
+    "Facebook": "https://www.facebook.com/softifytech",
+    "Location": "Sanmar RL Park View(7th Floor, Flat #D7), South Khulshi R/A, Chittagong",
+    "Details": "Softify Techonologies is one of the latest IT trend following software development company in Bangladesh backed by some young energetic engineers who are highly experienced to serve people with their passion and dedication on the digital world arena.\nSoftify's mission is to solve challenging technical problems in partnership with our clients. We understand the business needs of our clients, and how technology can be a tool to make modern businesses more profitable. Softify combines technical excellence with great customer service and value for money.\nWe value creativity and collaboration; ideas are shared and everybody contributes on an individual basis to the common goal. We create new teams for each project, ensuring the best possible combination of skills and experience to meet the client's needs and deliver high quality solutions.",
+    "Tech Stack": [
+      "ASP.net",
+      "MySQL"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Softnio",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://softnio.com",
+    "Career Page": "https://softnio.com/career",
+    "Linkedin": "https://www.linkedin.com/company/softnio",
+    "Facebook": "https://www.facebook.com/softnio",
+    "Location": "House #165, Lane No 3, Mohakhali DOHS, Dhaka",
+    "Details": "Softnio has been providing quality services to clients from different countries like Canada, USA, Australia, United Kingdom etc. Over than 8 years of experience in designing and developing websites beside we are creating product for global market place.",
+    "Tech Stack": [
+      "Laravel",
+      "ReactJS",
+      "Wordpress",
+      "NextJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Softwrd Ltd",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.softwrd.ai",
+    "Career Page": "https://www.softwrd.ai/careers",
+    "Linkedin": "https://www.linkedin.com/company/softwrd-ltd",
+    "Facebook": "https://www.facebook.com/softwrd",
+    "Location": "Nikunja",
+    "Details": "Softwrd is a fast-growing, well-capitalized Norwegian-Bangladeshi Startup\nbacked by international investors. The company is combining the two\ncountries’ resources to innovate and develop cutting-edge AI solutions to\nbring new innovations solving old problems. Softwrd has offices in Dhaka and Oslo.",
+    "Tech Stack": [
+      "Python",
+      "FastAPI",
+      "Javascript",
+      "Svelte"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "SpaGreen Creative",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://spagreen.net/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/spagreen/",
+    "Facebook": "https://www.facebook.com/spagreencreative",
+    "Location": "Mirpur DOHS",
+    "Details": "SpaGreen Creative is a top software company in Bangladesh. SpaGreen Creative has been providing premium software services worldwide since 2018. Web application, Android app, and iOS app development services, in particular. We enjoy tackling difficult projects.\n\nWorking with a variety of businesses throughout our career has been our greatest satisfaction. We deliver excellent services to our clients as a result of our hard work.",
+    "Tech Stack": [
+      "Laravel",
+      "PHP",
+      "Flutter",
+      "Java",
+      "VueJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Spring Rain Private Ltd",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://springrain.io",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Gulshan 1, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "NodeJS",
+      "ReactJS",
+      "KoaJS",
+      "AWS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "SSL Wireless",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://sslwireless.com/",
+    "Career Page": "https://sslwireless.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/ssl-wireless/mycompany/",
+    "Facebook": "https://www.facebook.com/SSLWireless",
+    "Location": "New Eskaton, Dhaka, Bangladesh",
+    "Details": "N/A",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "Javascript",
+      "Python",
+      "Java"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Strativ AB Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.strativ.se/",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Mirpur DOHS",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Python",
+      "React Native",
+      "ReactJS",
+      "Wordpress",
+      "Magento"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Streams Tech Ltd.",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://streamstech.com/",
+    "Career Page": "https://streamstech.com/stl-careers/",
+    "Linkedin": "https://www.linkedin.com/company/streamstech/",
+    "Facebook": "https://www.facebook.com/streamstech/",
+    "Location": "House No. 16, Suite F4, Road No. 23, Block B, Banani, Dhaka, Bangladesh",
+    "Details": "Streams Tech Ltd is an ISO 9001:2015 certified company. Streams Tech Ltd(STL) is a software development company providing full-cycle software engineering, custom application development, and system integration services. Our business goal is to help our clients meet their software development needs on time and within a budget while exceeding quality requirements. STL project managers plan, execute and monitor projects from initiation to closing to ensure each project is a success.  We specialize in the development of .Net applications, customized ArcGIS-based geographic information system (GIS) software, SharePoint and data integration, processing, analysis, and visualization systems. We are also very open to expanding our capabilities depending on your needs. We have successfully conceptualized, designed and developed complete software as well as customized products to suit our clients’ needs and we will do the same for you. Please contact us with any queries.\n \nOur engineers also perform environmental, water resources, and GIS modeling using special software. Our software development capabilities enhance our ability to find efficient solutions to modeling and data processing. We are committed to your success in any engineering and manufacturing application. Contact us if you need assistance with engineering, operations, automation, or modeling services.",
+    "Tech Stack": [
+      ".NET",
+      "ASP.net",
+      "ASP.NET Core",
+      "C#",
+      "SqlServer",
+      "AngularJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Surbana Jurong Bangladesh Ltd (SJi3)",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "N/A",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "This is mainly a Singapore-based builders company but software developers mostly work from home",
+    "Tech Stack": [
+      "ASP.net",
+      "PostgreSQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Sync Chron Tech",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://www.syncchrontech.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/sync-chron-tech-pvt-ltd",
+    "Facebook": "https://www.facebook.com/people/Sync-Chron-Tech-Pvt-Ltd/100086736234379/",
+    "Location": "Mohakhali, Dhaka",
+    "Details": "Sync Chron Tech is a Bangladesh-based software development company that provides its clients with State-of-the-art and completely custom software and digital solutions.",
+    "Tech Stack": [
+      "NextJS",
+      "ReactJS",
+      "Spring boot",
+      "Flutter",
+      "PostgreSQL",
+      "Figma"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "TAF Technology",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://www.taftechnology.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/taf-technology/",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Team Solutions Bangladesh",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "N/A",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Banglamotor, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Techetron Ventures Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.techetronventures.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/techetron-ventures-ltd",
+    "Facebook": "N/A",
+    "Location": "Gulshan 2, Dhaka, Bangladesh",
+    "Details": "Incepted in 2021 by experts in the Tech and Marketing world, Techetron Ventures Ltd. specializes in providing next-generation marketing and branding solutions as well as pioneering Technological Products, with a vision to redefine the industry standards.",
+    "Tech Stack": [
+      "Golang",
+      "Javascript",
+      "Kotlin",
+      "NextJS",
+      "ReactJS",
+      "Swift"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Technobd Web Solutions (Pvt) Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.technobd.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/technobd/",
+    "Facebook": "N/A",
+    "Location": "5th Floor, 46 Kazi Nazrul Islam Ave, Dhaka 1215",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "TechnoGenix Solutions",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://www.technogenixsolutions.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/technogenix-solutions",
+    "Facebook": "https://www.facebook.com/technogenixsolutions",
+    "Location": "6/2, Kazi Nazrul Islam Road, Lalmatia, Dhaka 1207, BD",
+    "Details": "TechnoGenix Solutions is a global software development and IT services-oriented company providing customized software development solutions backed by innovative & cutting-edge technology.\n\nProviding local and Global IT Solutions, holding an impressive customer retention rate of more than 90%, thanks to our team of 10+ top-notch professionals. To help clients get the most value from data, we combine modern approaches with proven results, functional and analytical knowledge.",
+    "Tech Stack": [
+      "ASP.net",
+      "DevOps",
+      "Flutter",
+      "Java",
+      "Kotlin",
+      "Laravel",
+      "MySQL",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "Ruby On Rails",
+      "Swift",
+      "VueJS",
+      "Express.js"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "TechnoNext Ltd.",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://technonext.com/",
+    "Career Page": "https://gigatechltd.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/technonext/",
+    "Facebook": "https://www.facebook.com/profile.php?id=100090609130913&mibextid=ZbWKwL",
+    "Location": "97, Sharawardy Avenue, Baridhara Diplomatic Zone, Dhaka-1212",
+    "Details": "TechnoNext is all about excellence, passion, and flexibility. We are developing innovative and creative products and services that provide total IT solutions. Among a plethora of services, web design and development, ERPs, CRMs, e-commerce solutions, business-to-business applications, business-to-client applications, Mobile App, IoT, AI, Machine Learning, BigData & DataScience, and internet portal management are few that we offer.",
+    "Tech Stack": [
+      "Java",
+      "ReactJS",
+      ".NET",
+      "Flutter"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "TechnoVista Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://technovista.com.bd/",
+    "Career Page": "https://technovista.com.bd/career/",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Nikunja-1",
+    "Details": "N/A",
+    "Tech Stack": [
+      "AngularJS",
+      "Javascript",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "Laravel",
+      "Java",
+      "Spring boot"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Techvillage",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://techvill.net/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/techvill/",
+    "Facebook": "N/A",
+    "Location": "Nikunja-2",
+    "Details": "Techvillage works on the most innovative web & mobile applications for people\nall around the world looking to build and scale their business. Techvillage worked hard and achieved great milestones in the largest international marketplace with over 8+ years of building many useful digital products for everyone. Techvillage specializes in Product Development, SaaS, Artificial Intelligence, Cryptocurrency, Ecommerce, ERP, Payment Gateway, Rental, BlockIo, Blockchain, CRM and Interactive templates.",
+    "Tech Stack": [
+      "Javascript",
+      "Laravel",
+      "NextJS",
+      "PHP",
+      "React Native",
+      "ReactJS",
+      "Tailwind CSS",
+      "MySQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Terms Brain",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://termsbrain.com/",
+    "Career Page": "https://www.termsbrain.com/career.php",
+    "Linkedin": "https://www.linkedin.com/company/termsbrain/",
+    "Facebook": "https://facebook.com/termsbrain",
+    "Location": "Highway Society Road, Lal Khan Bazaar, Chattogram",
+    "Details": "Terms Brain is a leading technology company that provides software, AI, marketing and IT solutions to clients across the globe. We are a team of passionate and innovative professionals who are committed to delivering high-quality products and services that meet the needs and expectations of our customers. Whether you need a custom software development, a cutting-edge AI solution, a digital marketing strategy or an IT consultancy, we have the expertise and experience to help you achieve your goals. At Terms Brain, we believe in creating long-term relationships with our clients by providing them with the best solutions at the best prices. We are always ready to take on new challenges and explore new opportunities in the IT industry. If you are looking for a reliable and trustworthy IT partner, look no further than Terms Brain. Contact us today and let us help you transform your business with our IT solutions.",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "VueJS",
+      "ReactJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Teton Private Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://tetonelectronics.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/tetonltd/",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Themefisher",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.themefisher.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Mohammadpur",
+    "Details": "N/A",
+    "Tech Stack": [
+      "MongoDB",
+      "ReactJS",
+      "NodeJS",
+      "Express.js"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Therap (BD) Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://therapbd.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/therapbd/",
+    "Facebook": "https://www.facebook.com/TherapBD",
+    "Location": "Banani, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Java",
+      "Spring boot",
+      "ReactJS",
+      "Oracle"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "ThriveDesk",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://www.thrivedesk.com/ ",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/thrivedeskhq/",
+    "Facebook": "N/A",
+    "Location": "Shyamoli, Dhaka",
+    "Details": "ThriveDesk is a pioneer SaaS company from Bangladesh. Building customer experience software for business of all sizes.",
+    "Tech Stack": [
+      "PHP",
+      "AngularJS",
+      "ReactJS",
+      "Javascript",
+      "Python"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Tirzok Private Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://tirzok.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Niketon, Gulshan",
+    "Details": "N/A",
+    "Tech Stack": [
+      "ReactJS",
+      "Spring boot",
+      "PostgreSQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "TopOfStack Software Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://topofstacksoftware.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/topofstack-software/",
+    "Facebook": "https://www.facebook.com/TopOfStackSoftware",
+    "Location": "20/16, Tajmahal Road, Mohammadpur, Dhaka",
+    "Details": "TopOfStack Software Ltd. is the best web design & development company with strong frontend backend team. It provides customized corporate level web solutions for e-Commerce, Services, Finance, Education etc. We support with complex Database design, Admin panel, API/Web-services (REST, SOAP, JSON, XML)\n\nAs Top mobile developer company, TopOfStack Software Ltd. delivered numerous iPhone,Android apps with eye catching Graphics Designs for different business likes Education, Consumer, Finance, Services, e-Commerce, Employment, Religion etc.",
+    "Tech Stack": [
+      "AngularJS",
+      "Express.js",
+      "NestJS",
+      "NodeJS",
+      "ReactJS",
+      "NextJS",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "TulipTech",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://tulip-tech.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/tuliptech/",
+    "Facebook": "https://www.facebook.com/tuliptechltd",
+    "Location": "N/A",
+    "Details": "N/A",
+    "Tech Stack": [],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "UddoktaPay",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://uddoktapay.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/uddoktapay",
+    "Facebook": "https://facebook.com/uddoktapay",
+    "Location": "231 Green Road, Dhaka",
+    "Details": "UddoktaPay is a self-hosted payment automation software designed to help businesses manage their financial operations more efficiently. It offers features such as invoicing, billing management, and payment processing, as well as built-in API integrations for popular mobile financial services (MFS) and global payment options.",
+    "Tech Stack": [
+      "PHP",
+      "Laravel"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "UMR Labs",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://umrlabs.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/umr-labs",
+    "Facebook": "https://www.facebook.com/umrlabs",
+    "Location": "West Wind Point, Cha 89/4, 1st Floor, Pragati Shoroni, Dhaka - 1212",
+    "Details": "UMR Labs provides professional Tech services support to small & large businesses globally. We jointly work with few firms in US-UK-BD.\n\nWe employ over experiences IT architects, marketing, call-center and UI/UX professionals and pride ourselves on providing the quality and creativity of a big agency with the attention, commitment, and care of an in- house team.",
+    "Tech Stack": [
+      "PHP",
+      "ReactJS",
+      "Wordpress",
+      "Javascript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "UniClient Technologies",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.uniclients.com",
+    "Career Page": "https://uniclients.com/career",
+    "Linkedin": "https://www.linkedin.com/company/uniclients",
+    "Facebook": "https://www.facebook.com/uniclients",
+    "Location": "Level 05 TAA- 111, Tropical Maanco Tower, 112 Gulshan Badda Link Rd, Dhaka 1212",
+    "Details": "UniClient Technologies is a trailblazing tech company leading the change in digital innovation, dedicated to solving complex industrial problems through cutting-edge digital products. Our unwavering commitment to excellence and forward-thinking approach keep us at the forefront of market-leading disruptors who are revolutionizing the industry landscape.",
+    "Tech Stack": [
+      "NodeJS",
+      "ReactJS",
+      "NextJS",
+      "NestJS",
+      "PostgreSQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "UnivaHost",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://univahost.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/univa-host",
+    "Facebook": "https://www.facebook.com/UnivaHost.Page",
+    "Location": "15, 1012/1 Ahmed Plaza, Level 2, Court Road, Brahmanbaria 3400, Bangladesh.",
+    "Details": "UnivaHost is leading World-Wide Domain Hosting Platform. UnivaHost is a dedicated web hosting company that offers World-wide Domain Hosting, Reseller Hosting, Shared Hosting, VPS server, Dedicated Server, Cheap rate Domain name at affordable price. So, let's come, join us and spark your business with us.",
+    "Tech Stack": [
+      "PHP",
+      "Server administration"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "V2 Technologies Ltd.",
+    "Work Type": [
+      "On site",
+      "Hybrid"
+    ],
+    "Website": "https://v2.ltd/",
+    "Career Page": "https://v2.ltd/career/",
+    "Linkedin": "https://www.linkedin.com/company/v2-tech-ltd/mycompany/",
+    "Facebook": "https://www.facebook.com/V2TechnologiesLtd",
+    "Location": "Mohakhali DOHS",
+    "Details": "V2 Technologies Ltd. Is an Information Technology Solution provider who helps you elevate your business to the next level leveraging cutting edge technology.\n\nHaving its headquarter in Bangladesh, V2 has also expanded its regional offices at Malaysia & Singapore as Moonshot Technologies. Comprising a bunch of young energetic people, we are always pushing ourselves for new business innovation and helping our clients to transform their businesses.",
+    "Tech Stack": [
+      "Javascript",
+      "Python",
+      "MySQL"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Vivasoft Limited",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://vivasoftltd.com/",
+    "Career Page": "https://vivasoftltd.com/career/",
+    "Linkedin": "https://www.linkedin.com/company/vivasoftltd/",
+    "Facebook": "https://www.facebook.com/vivasoftltd",
+    "Location": "Dhaka Office  Floor #11, 16 & 19 Ahmed Tower, 28, 30 Kemal Ataturk Ave, Dhaka 1213  Rajshahi Office  6/A, Rabeya Villa, Baliapakur Boro Bottola, Ward – 27, Boalia, Rajshahi-6204",
+    "Details": "To Vivasoft, there is no differentiation between customers, co workers, and the people who run the business. We develop innovative software to help businesses operate more efficiently while maintaining the best possible relations with our customers and coworkers base..\n\nOur services are used by some of the country's largest organizations. We have a team of experienced professionals who are passionate about their work and aim to provide our clients with the best possible service.",
+    "Tech Stack": [
+      "Javascript",
+      "Python",
+      "Golang"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "W3 Engineers Ltd.",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://w3engineers.com",
+    "Career Page": "https://w3engineers.com/career.html",
+    "Linkedin": "https://www.linkedin.com/company/w3engineers",
+    "Facebook": "https://www.facebook.com/w3engineers",
+    "Location": "World Business Centrum 4th Floor, 76/A, Banani-11, Dhaka-1213, Bangladesh.",
+    "Details": "W3 Engineers Ltd is a fast-paced IT solutions provider that specializes in delivering innovative solutions and strategies that drive business growth. With over a decade of experience in providing technology services, quality software products, and offshore team management to clients worldwide, we have established a reputation for excellence in the industry. Our team of experts stays ahead of emerging technologies and industry trends to ensure that we can always provide the best solutions for our clients. We understand the vital role technology plays in businesses and work closely with our clients to tailor our services to meet their specific needs, contact us today to discover how we can help you achieve your business goals.",
+    "Tech Stack": [
+      "Python",
+      "ReactJS",
+      "PostgreSQL",
+      "AWS",
+      "Golang"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Wealcoder",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://wealcoder.com/",
+    "Career Page": "https://wealcoder.com/career/",
+    "Linkedin": "N/A",
+    "Facebook": "https://www.facebook.com/wealcoder",
+    "Location": "Mirpur 2, Dhaka",
+    "Details": "Wealcoder is a reputable company specializing in the creation of cutting-edge and robust WordPress themes, plugins, and Webflow templates. Our team of experts is committed to delivering exceptional quality products that cater to the unique needs of our customers",
+    "Tech Stack": [
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Web Relaxer",
+    "Work Type": [
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://webrelaxer.com/",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "N/A",
+    "Details": "We offer professional web design & development, Woocommerce website, Site Speed Optimization, WordPress Maintenance Plan, SEO, Web Accessibility + ADA  services at affordable rates to help your business attract more visitors and keep them on your site!",
+    "Tech Stack": [
+      "Laravel",
+      "Shopify",
+      "Wordpress",
+      "VueJS",
+      "ReactJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "WebAppick",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://webappick.com",
+    "Career Page": "https://webappick.com/career",
+    "Linkedin": "https://www.linkedin.com/company/webappick",
+    "Facebook": "https://www.facebook.com/webappick",
+    "Location": "Ring Road, Mohammadpur, Dhaka",
+    "Details": "N/A",
+    "Tech Stack": [
+      "Wordpress"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "weDevs Ltd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://wedevs.com",
+    "Career Page": "https://wedevs.com/career",
+    "Linkedin": "https://www.linkedin.com/company/wedevs",
+    "Facebook": "https://www.facebook.com/weDevs",
+    "Location": "Level:03, House:1005,1007, Avenue:11, Road:09, Mirpur DOHS, Dhaka 1216",
+    "Details": "weDevs is the maker of Dokan Multivendor, WP User Frontend, WP Project Manager, WP ERP and some other exclusive WordPress products. We are innovators who are constantly making WordPress suitable for solving any kind of business problem. Our existence depends on making WordPress and SaaS products that help to scale your business.",
+    "Tech Stack": [
+      "Javascript",
+      "Laravel",
+      "NodeJS",
+      "PHP",
+      "ReactJS",
+      "VueJS",
+      "Wordpress",
+      "TypeScript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Welldev Bangladesh Limited",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://www.welldev.io/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/welldevintl/",
+    "Facebook": "https://www.facebook.com/Welldev",
+    "Location": "22nd and 25th Floor, Ahmed Tower, Kemal Ataturk Ave, Dhaka 1212",
+    "Details": "Seasoned tech experts providing reliable software development services to match specified requirements, budgets and timeframes.",
+    "Tech Stack": [
+      "Java",
+      "ASP.net",
+      "Ruby On Rails"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "WPPOOL",
+    "Work Type": [
+      "Remote"
+    ],
+    "Website": "https://wppool.dev/",
+    "Career Page": "https://careers.wppool.dev/",
+    "Linkedin": "https://www.linkedin.com/company/wppool/",
+    "Facebook": "https://www.facebook.com/groups/wppoolcommunity/",
+    "Location": "N/A",
+    "Details": "A fast-growing startup with a versatile and energetic team - WPPOOL promises to build high-quality and high-performance WordPress plugins and themes.\n\nWe are the creator of WP Dark Mode, Google Sheets to WP Table Live Sync, Easy Video Reviews, Jitsi Meet, Zero BS Accounting, KeenShot, and some other unique WordPress products. WPPOOL is always dedicated to create and craft innovative solutions for our users.",
+    "Tech Stack": [
+      "PHP"
+    ],
+    "Hires Fresher": false,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Xgenious",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://xgenious.com",
+    "Career Page": "https://xgenious.com/career-with-us",
+    "Linkedin": "https://www.linkedin.com/company/xgenious/mycompany",
+    "Facebook": "https://www.facebook.com/xgenious",
+    "Location": "Banasree, Rampura, Dhaka",
+    "Details": "Xgenious is a technology-driven agency that excels in propelling businesses into the digital forefront. We pride ourselves on creativity, agility, and innovative ideas to foster innovation. With a client base of over 3.5K and an impressive collection of positive reviews, Xgenious has a proven track record of delivering high-quality services across various domains, including Php Laravel Script, Laravel ECommerce, Fundraising Script, and Multipurpose Website script. Our commitment to customer satisfaction and continuous employee growth highlights their approach to overcoming digital challenges while maintaining a dynamic and inclusive workplace culture.",
+    "Tech Stack": [
+      "Apache",
+      "MySQL",
+      "PHP",
+      "Linux"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "XpertLab Bd",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://www.xpertlabbd.com",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/xpertlab-bd-ltd/",
+    "Facebook": "https://www.facebook.com/XpertLabBD",
+    "Location": "Sharifa Manzil, Flat: 9B, House:32/1, Road: 3, Shyamoli, Dhaka-1207, Bangladesh",
+    "Details": "N/A",
+    "Tech Stack": [
+      "C#",
+      "Java",
+      "Flutter",
+      "AngularJS"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "Yetfix Limited",
+    "Work Type": [
+      "Hybrid"
+    ],
+    "Website": "https://yetfix.com/",
+    "Career Page": "N/A",
+    "Linkedin": "https://www.linkedin.com/company/yetfix-limited/",
+    "Facebook": "https://www.facebook.com/yetfixltd",
+    "Location": "Ring Road, Shamoli, Dhaka",
+    "Details": "At Yetfix Limited, our mission is to empower businesses and individuals through innovative software solutions. We are committed to delivering cutting-edge technology that enhances efficiency, productivity, and user experiences.",
+    "Tech Stack": [
+      "Apache",
+      "PHP",
+      "MySQL",
+      "Linux"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  },
+  {
+    "Company Name": "ZAAG Systems Limited",
+    "Work Type": [
+      "On site",
+      "Hybrid",
+      "Remote"
+    ],
+    "Website": "https://zaagsys.com",
+    "Career Page": "https://zaagsys.com/career",
+    "Linkedin": "https://www.linkedin.com/company/zaagsys/mycompany/",
+    "Facebook": "https://www.facebook.com/zaagsys",
+    "Location": "Level 06, House 05, Road 12, Sector 1, Uttara Model Town, Dhaka",
+    "Details": "At ZAAG, we develop innovative and creative products and services that provide total communication and information solutions. Our Mission is \"Making customers happy with Technology”.  \n\nAmong a plethora of products and services, web design and development, Artificial Intelligence Solution, tailor-made applications, Operation Management Systems, CRM, ERP, HR Management System, E-commerce solutions, Business-to-Business applications, Business-to-Client applications, are a few that we offer.  \n\nOur business philosophy is to assure the highest quality product, total client satisfaction, timely delivery of solutions, and the best quality/price ratio found in the industry. We put the emphasis on offering a high degree of product user-friendliness through positive, creative, and focused company staff.",
+    "Tech Stack": [
+      "Flutter",
+      "Java",
+      "MongoDB",
+      "NextJS",
+      "NodeJS",
+      "React Native",
+      "ReactJS",
+      "TypeScript"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": false
+  },
+  {
+    "Company Name": "Zaman IT",
+    "Work Type": [
+      "On site"
+    ],
+    "Website": "https://zaman-it.com",
+    "Career Page": "N/A",
+    "Linkedin": "N/A",
+    "Facebook": "N/A",
+    "Location": "Road:13, Sector:10, Uttara, Dhaka - Bangladesh",
+    "Details": "N/A",
+    "Tech Stack": [
+      "PHP",
+      "Laravel",
+      "Wordpress"
+    ],
+    "Hires Fresher": true,
+    "Hires Intern": true
+  }
+]
